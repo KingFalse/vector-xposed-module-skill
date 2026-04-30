@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vector Xposed"
+  short_description: "Build Vector Xposed modules"
+  default_prompt: "Use $vector-xposed-module-skill to create a Vector Xposed module that shows a Toast when injected."

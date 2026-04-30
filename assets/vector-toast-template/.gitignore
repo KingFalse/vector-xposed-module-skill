@@ -1,0 +1,7 @@
+.gradle/
+build/
+app/build/
+libxposed-stubs/build/
+local.properties
+*.iml
+.idea/

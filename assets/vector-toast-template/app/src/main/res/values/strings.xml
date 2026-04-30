@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Vector Toast Module</string>
+    <string name="module_description">Vector startup Toast injection proof</string>
+</resources>
